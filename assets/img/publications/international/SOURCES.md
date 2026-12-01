@@ -28,7 +28,7 @@
 
 ## 공개 논문에 수록된 도판
 
-다음 도판은 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)로 제공됩니다. 카드에서는 도판의 가운데를 확대해 표시하며, 모달에서는 전체 구도를 볼 수 있습니다.
+다음 도판은 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)로 제공됩니다. 카드에서는 도판의 가운데를 확대해 표시합니다.
 
 | 카드 이미지 | 저자와 원문 위치 | 원본 파일 |
 | --- | --- | --- |
